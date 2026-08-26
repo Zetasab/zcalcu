@@ -1,10 +1,12 @@
 # zcalcu
 
-Calculadora estilo iPhone hecha con HTML, CSS y JavaScript puro. Solo soporta las cuatro operaciones básicas: suma, resta, multiplicación y división.
-
 ## Demo
 
 🔗 [zcalcu.vercel.app](https://zcalcu.vercel.app)
+
+![Portada](portada.png)
+
+Calculadora estilo iPhone hecha con HTML, CSS y JavaScript puro. Solo soporta las cuatro operaciones básicas: suma, resta, multiplicación y división.
 
 ## Características
 
